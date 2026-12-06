@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Trading journal | OBI.</title>
+<meta name="theme-color" content="#0b0d10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d10;--ink:#050607;--paper:#f2ece0;--acc:#d4af37;--acc2:#f1d98a;--accd:#8a6d1c;--loss:#e0655a;--mut:#a3a29c;--line:rgba(255,255,255,.12);--card:#12151a;
+--d:'Bricolage Grotesque','Arial Black',system-ui,sans-serif;--b:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif}
+[data-theme=green]{--acc:#2fc48d;--acc2:#8ef0c6;--accd:#127a55}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(ellipse at 80% -10%,#171b21,var(--bg) 55%);color:var(--paper);font:400 1rem/1.6 var(--b);min-height:100vh}
+a{color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+header{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,4vw,3rem);border-bottom:1px solid var(--line)}
+.logo{font:800 1.5rem var(--d);text-decoration:none}.back{color:var(--acc2);font-weight:600;text-decoration:none}
+main{max-width:76rem;margin:0 auto;padding:2.5rem clamp(1rem,4vw,3rem) 5rem}
+h1{font:800 clamp(2.4rem,6vw,4.6rem)/1 var(--d);letter-spacing:-.03em}
+.sub{color:var(--mut);max-width:40rem;margin:.8rem 0 2rem}
+h2{font:800 1.35rem var(--d);margin-bottom:1rem;letter-spacing:-.01em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.4rem}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.8rem;margin-bottom:1.2rem}
+.kpi b{display:block;font:800 1.9rem var(--d);color:var(--acc2)}.kpi span{color:var(--mut);font-size:.88rem}
+.grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:1.2rem;margin-bottom:1.2rem;align-items:start}
+.drop{display:grid;place-items:center;text-align:center;min-height:11rem;border:2px dashed var(--acc);border-radius:14px;cursor:pointer;color:var(--mut);padding:1rem;overflow:hidden}
+.drop.over{background:rgba(255,255,255,.05)}.drop img{max-height:15rem;border-radius:8px}
+.drop input{position:absolute;opacity:0;pointer-events:none}
+label{display:block;font-size:.85rem;font-weight:600;margin:.8rem 0 .25rem}
+input,select,textarea{width:100%;background:#0b0d10;color:var(--paper);border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;font:inherit}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.btn{display:inline-block;border:0;cursor:pointer;font:700 .95rem var(--b);padding:.75rem 1.4rem;border-radius:99px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.p{background:var(--acc);color:var(--ink)}.g{background:transparent;border:1.5px solid var(--acc);color:var(--acc2)}
+.acts{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.1rem}
+#msg{margin-top:.8rem;min-height:1.4rem;font-size:.9rem;color:var(--acc2)}
+svg text{fill:var(--mut);font:11px var(--b)}
+.bars div{display:grid;grid-template-columns:5.5rem 1fr 3.4rem;gap:.6rem;align-items:center;font-size:.9rem;margin:.45rem 0}
+.bars i{display:block;height:10px;border-radius:5px;background:var(--acc)}.bars i.n{background:var(--loss)}
+.trades{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1rem}
+.t{padding:0;overflow:hidden}.t img{width:100%;height:9rem;object-fit:cover;cursor:zoom-in;display:block;background:#000}
+.t div{padding:.9rem 1rem}.t h3{font:800 1.1rem var(--d);display:flex;justify-content:space-between}
+.t small{color:var(--mut)}.t p{font-size:.85rem;color:var(--mut);margin:.4rem 0}
+.w{color:var(--acc2)}.l{color:var(--loss)}
+.t button{background:none;border:0;color:var(--mut);cursor:pointer;font:600 .8rem var(--b);padding:0;text-decoration:underline}
+details{margin-top:1.5rem}summary{cursor:pointer;font-weight:700;color:var(--acc2)}
+dialog{border:0;background:transparent;max-width:92vw}dialog::backdrop{background:rgba(0,0,0,.85)}dialog img{max-width:92vw;max-height:88vh;border-radius:10px}
+.empty{color:var(--mut);padding:1rem 0}
+.note{color:var(--mut);font-size:.85rem;margin-top:2rem;max-width:44rem}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="index.html">OBI.</a><a class="back" href="index.html#expertise">Back to portfolio</a></header>
+<main>
+  <h1>Trading journal</h1>
+  <p class="sub">Upload a chart screenshot, let the analysis fill in the details, then save it. Your dashboard updates as you log trades. Demo account research only, no live performance claims.</p>
+
+  <section class="kpis" id="kpis" aria-label="Summary"></section>
+
+  <div class="grid">
+    <section class="card" aria-label="Log a trade">
+      <h2>Log a trade</h2>
+      <label class="drop" id="drop" for="file">
+        <span id="dropText">Drop a screenshot here or click to choose</span>
+        <input id="file" type="file" accept="image/*">
+      </label>
+      <div class="acts"><button class="btn g" id="analyse" type="button">Analyse screenshot</button></div>
+      <div id="msg" role="status" aria-live="polite"></div>
+      <div class="row"><div><label for="date">Date</label><input id="date" type="date"></div>
+        <div><label for="pair">Instrument</label><input id="pair" placeholder="EURUSD, XAUUSD, US30"></div></div>
+      <div class="row"><div><label for="dir">Direction</label><select id="dir"><option>Long</option><option>Short</option></select></div>
+        <div><label for="rr">Result in R</label><input id="rr" type="number" step="0.01" placeholder="2 or -1"></div></div>
+      <div class="row3"><div><label for="entry">Entry</label><input id="entry" type="number" step="any"></div>
+        <div><label for="sl">Stop</label><input id="sl" type="number" step="any"></div>
+        <div><label for="tp">Target</label><input id="tp" type="number" step="any"></div></div>
+      <label for="notes">Setup and notes</label><textarea id="notes" rows="3" placeholder="What was the setup? What did you learn?"></textarea>
+      <div class="acts"><button class="btn p" id="save" type="button">Save to journal</button></div>
+    </section>
+
+    <section class="card" aria-label="Charts">
+      <h2>Equity curve in R</h2>
+      <div id="curve"></div>
+      <h2 style="margin-top:1.6rem">Result by instrument</h2>
+      <div class="bars" id="bars"></div>
+    </section>
+  </div>
+
+  <h2>Recorded trades</h2>
+  <div class="trades" id="trades"></div>
+
+  <details class="card">
+    <summary>Settings, backup and AI analysis</summary>
+    <label for="hook">n8n webhook URL for screenshot analysis</label>
+    <input id="hook" type="url" placeholder="https://your-n8n.example.com/webhook/trade-analysis">
+    <p class="note" style="margin-top:.6rem">The page sends the screenshot as form data (field name <b>file</b>). Your workflow should return JSON with any of: pair, direction, entry, sl, tp, result_r, notes. Allow this site's address under CORS in the Webhook node.</p>
+    <div class="acts"><button class="btn g" id="saveHook" type="button">Save URL</button><button class="btn g" id="export" type="button">Export backup</button>
+      <label class="btn g" style="margin:0;cursor:pointer">Import backup<input id="import" type="file" accept="application/json" hidden></label>
+      <button class="btn g" id="theme" type="button">Gold / Green</button></div>
+  </details>
+  <p class="note">Trades are stored privately in this browser on this device. Export a backup regularly, because clearing browser data deletes them. Screenshot analysis is a research aid, not financial advice.</p>
+</main>
+<dialog id="viewer"><img alt="Trade screenshot" id="big"></dialog>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},root=document.documentElement,img=null,file=null;
+try{if(localStorage.getItem('obi-theme')==='green')root.dataset.theme='green'}catch(e){}
+$('theme').onclick=function(){var g=root.dataset.theme!=='green';root.dataset.theme=g?'green':'';try{localStorage.setItem('obi-theme',g?'green':'gold')}catch(e){}};
+$('date').valueAsDate=new Date();
+try{$('hook').value=localStorage.getItem('obi-hook')||''}catch(e){}
+function esc(s){var d=document.createElement('div');d.textContent=s==null?'':s;return d.innerHTML}
+function say(t){$('msg').textContent=t}
+
+/* storage */
+var dbp=new Promise(function(res,rej){var q=indexedDB.open('obi-journal',1);q.onupgradeneeded=function(){q.result.createObjectStore('trades',{keyPath:'id'})};q.onsuccess=function(){res(q.result)};q.onerror=function(){rej(q.error)}});
+function tx(m,f){return dbp.then(function(db){return new Promise(function(res,rej){var s=db.transaction('trades',m).objectStore('trades'),r=f(s);r.onsuccess=function(){res(r.result)};r.onerror=function(){rej(r.error)}})})}
+var all=function(){return tx('readonly',function(s){return s.getAll()})},put=function(t){return tx('readwrite',function(s){return s.put(t)})},del=function(id){return tx('readwrite',function(s){return s['delete'](id)})};
+
+/* image */
+function shrink(f){return new Promise(function(res,rej){var r=new FileReader();r.onload=function(){var i=new Image();i.onload=function(){var k=Math.min(1,1100/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);res(c.toDataURL('image/jpeg',.72))};i.onerror=rej;i.src=r.result};r.onerror=rej;r.readAsDataURL(f)})}
+function pick(f){if(!f||!/^image\//.test(f.type)){say('Please choose an image file.');return}
+  file=f;shrink(f).then(function(u){img=u;$('drop').innerHTML='<img alt="Screenshot preview" src="'+u+'"><input id="file" type="file" accept="image/*">';$('file').onchange=function(e){pick(e.target.files[0])};say('Screenshot ready. Analyse it or fill in the details.')}).catch(function(){say('Could not read that image.')})}
+$('file').onchange=function(e){pick(e.target.files[0])};
+var dz=$('drop');['dragover','dragenter'].forEach(function(n){dz.addEventListener(n,function(e){e.preventDefault();dz.classList.add('over')})});
+['dragleave','drop'].forEach(function(n){dz.addEventListener(n,function(e){e.preventDefault();dz.classList.remove('over')})});
+dz.addEventListener('drop',function(e){pick(e.dataTransfer.files[0])});
+addEventListener('paste',function(e){var f=e.clipboardData&&e.clipboardData.files[0];if(f)pick(f)});
+
+/* analysis through n8n */
+$('analyse').onclick=function(){
+  var url=$('hook').value.trim();
+  if(!file){say('Add a screenshot first.');return}
+  if(!url){say('Analysis needs your n8n webhook URL. Add it under Settings, or fill in the details by hand.');$('hook').closest('details').open=true;return}
+  say('Analysing screenshot…');var fd=new FormData();fd.append('file',file,file.name||'screenshot.png');
+  fetch(url,{method:'POST',body:fd}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+    j=Array.isArray(j)?j[0]:j;var m={pair:'pair',direction:'dir',entry:'entry',sl:'sl',tp:'tp',result_r:'rr',notes:'notes'},n=0;
+    Object.keys(m).forEach(function(k){if(j&&j[k]!=null&&j[k]!==''){var v=j[k];if(k==='direction')v=/short|sell/i.test(v)?'Short':'Long';$(m[k]).value=v;n++}});
+    say(n?'Analysis filled '+n+' fields. Check them, then save.':'The workflow replied but returned no usable fields.')
+  }).catch(function(){say('Analysis failed. Check the webhook URL, that the workflow is active and that CORS allows this site.')})};
+$('saveHook').onclick=function(){try{localStorage.setItem('obi-hook',$('hook').value.trim());say('Webhook saved.')}catch(e){say('Could not save the URL.')}};
+
+/* save */
+$('save').onclick=function(){
+  var pair=$('pair').value.trim().toUpperCase(),rr=parseFloat($('rr').value);
+  if(!pair||isNaN(rr)){say('Add at least the instrument and the result in R.');return}
+  var t={id:Date.now(),date:$('date').value,pair:pair,dir:$('dir').value,entry:$('entry').value,sl:$('sl').value,tp:$('tp').value,rr:rr,notes:$('notes').value.trim(),img:img};
+  put(t).then(function(){['pair','rr','entry','sl','tp','notes'].forEach(function(i){$(i).value=''});img=null;file=null;
+    $('drop').innerHTML='<span>Drop a screenshot here or click to choose</span><input id="file" type="file" accept="image/*">';$('file').onchange=function(e){pick(e.target.files[0])};
+    say('Saved to your journal.');render()}).catch(function(){say('Could not save. Browser storage may be blocked.')})};
+
+/* dashboard */
+function fmt(n){return (n>0?'+':'')+n.toFixed(2)}
+function render(){all().then(function(L){
+  L.sort(function(a,b){return (a.date||'').localeCompare(b.date||'')||a.id-b.id});
+  var n=L.length,w=L.filter(function(t){return t.rr>0}),lo=L.filter(function(t){return t.rr<0}),tot=L.reduce(function(a,t){return a+t.rr},0),
+  gw=w.reduce(function(a,t){return a+t.rr},0),gl=Math.abs(lo.reduce(function(a,t){return a+t.rr},0)),
+  best=n?Math.max.apply(0,L.map(function(t){return t.rr})):0,worst=n?Math.min.apply(0,L.map(function(t){return t.rr})):0;
+  var k=[['Trades',n],['Win rate',n?Math.round(w.length/n*100)+'%':'0%'],['Total R',fmt(tot)],['Average R',n?fmt(tot/n):'0.00'],['Profit factor',gl?(gw/gl).toFixed(2):(gw?'∞':'0.00')],['Best / worst',n?fmt(best)+' / '+fmt(worst):'0 / 0']];
+  $('kpis').innerHTML=k.map(function(x){return '<div class="card kpi"><b>'+esc(x[1])+'</b><span>'+x[0]+'</span></div>'}).join('');
+  /* curve */
+  if(n<2){$('curve').innerHTML='<p class="empty">Log two or more trades to see your equity curve.</p>'}else{
+    var c=0,pts=[0].concat(L.map(function(t){return c+=t.rr})),mn=Math.min.apply(0,pts),mx=Math.max.apply(0,pts),W=600,H=220,P=28,rg=(mx-mn)||1;
+    var X=function(i){return P+i*(W-2*P)/(pts.length-1)},Y=function(v){return H-P-(v-mn)/rg*(H-2*P)};
+    var d=pts.map(function(v,i){return (i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)}).join(' ');
+    $('curve').innerHTML='<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Cumulative R over '+n+' trades"><line x1="'+P+'" x2="'+(W-P)+'" y1="'+Y(0)+'" y2="'+Y(0)+'" stroke="rgba(255,255,255,.2)" stroke-dasharray="4 4"/><path d="'+d+' L'+X(pts.length-1)+' '+Y(0)+' L'+X(0)+' '+Y(0)+'Z" fill="var(--acc)" opacity=".14"/><path d="'+d+'" fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-linejoin="round"/><text x="'+P+'" y="14">'+fmt(mx)+'R</text><text x="'+P+'" y="'+(H-6)+'">'+fmt(mn)+'R</text></svg>'}
+  /* by pair */
+  var by={};L.forEach(function(t){by[t.pair]=(by[t.pair]||0)+t.rr});var ks=Object.keys(by).sort(function(a,b){return by[b]-by[a]}),m=Math.max.apply(0,ks.map(function(p){return Math.abs(by[p])}))||1;
+  $('bars').innerHTML=ks.length?ks.map(function(p){return '<div><span>'+esc(p)+'</span><span><i class="'+(by[p]<0?'n':'')+'" style="width:'+Math.max(4,Math.abs(by[p])/m*100)+'%"></i></span><span>'+fmt(by[p])+'R</span></div>'}).join(''):'<p class="empty">No trades recorded yet.</p>';
+  /* list */
+  var R=L.slice().reverse();
+  $('trades').innerHTML=R.length?R.map(function(t){return '<article class="card t">'+(t.img?'<img data-id="'+t.id+'" alt="Screenshot of '+esc(t.pair)+' trade" src="'+t.img+'">':'')+'<div><h3><span>'+esc(t.pair)+'</span><span class="'+(t.rr>=0?'w':'l')+'">'+fmt(t.rr)+'R</span></h3><small>'+esc(t.dir)+' · '+esc(t.date)+'</small>'+(t.notes?'<p>'+esc(t.notes)+'</p>':'')+'<button data-del="'+t.id+'" type="button">Delete</button></div></article>'}).join(''):'<p class="empty">Nothing recorded yet. Your first trade will appear here.</p>';
+})}
+$('trades').onclick=function(e){var d=e.target.dataset;
+  if(d.del&&confirm('Delete this trade?'))del(+d.del).then(render);
+  if(d.id)all().then(function(L){var t=L.filter(function(x){return x.id==d.id})[0];if(t){$('big').src=t.img;$('viewer').showModal()}})};
+$('viewer').onclick=function(){this.close()};
+
+/* backup */
+$('export').onclick=function(){all().then(function(L){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(L)],{type:'application/json'}));a.download='trading-journal-backup.json';a.click()})};
+$('import').onchange=function(e){var f=e.target.files[0];if(!f)return;f.text().then(function(x){var L=JSON.parse(x);return Promise.all(L.map(put))}).then(function(){say('Backup imported.');render()}).catch(function(){say('That file is not a valid backup.')})};
+render();
+})();
+</script>
+</body>
+</html>

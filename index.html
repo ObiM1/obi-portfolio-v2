@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBI. | Dream. Build. Invest.</title>
+<meta name="description" content="Obi's portfolio: Centurion real estate, web and CRM development, AI automation and trading research.">
+<meta name="theme-color" content="#0b0d10">
+<meta property="og:title" content="OBI. | Dream. Build. Invest.">
+<meta property="og:description" content="Centurion real estate, web development, AI automation and trading research.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--dusk:#0b0d10;--ink:#050607;--paper:#f2ece0;--acc:#d4af37;--acc2:#f1d98a;--accd:#8a6d1c;--jac:var(--acc2);--gold:var(--acc);--glow:rgba(212,175,55,.16);--glow2:rgba(212,175,55,.45);--tagbg:rgba(212,175,55,.14);--mut:#a3a29c;
+--d:'Bricolage Grotesque','Arial Black',system-ui,sans-serif;--b:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif}
+[data-theme=green]{--acc:#2fc48d;--acc2:#8ef0c6;--accd:#127a55;--glow:rgba(47,196,141,.16);--glow2:rgba(47,196,141,.45);--tagbg:rgba(47,196,141,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--dusk);color:var(--paper);font:400 1.05rem/1.65 var(--b);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+img{max-width:100%;display:block}
+.glow{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(520px circle at var(--x,70%) var(--y,20%),var(--glow),transparent 70%)}
+main,header,footer{position:relative;z-index:1}
+#bolt{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:45}
+.bar{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--jac),var(--gold));transform:scaleX(0);transform-origin:0 50%;z-index:60}
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,4vw,3rem);backdrop-filter:blur(14px);background:rgba(11,13,16,.6)}
+.logo{font:800 1.5rem var(--d);text-decoration:none;letter-spacing:-.02em}
+nav{display:flex;gap:clamp(.8rem,2.5vw,2rem);align-items:center;font-weight:500;font-size:.95rem}
+nav a{text-decoration:none;opacity:.8;transition:opacity .2s}nav a:hover{opacity:1}
+nav .cta{opacity:1;background:var(--gold);color:var(--ink);padding:.5rem 1.1rem;border-radius:99px;font-weight:700}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:.9rem 1.7rem;border-radius:99px;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.p{background:var(--gold);color:var(--ink)}.btn.g{border:1.5px solid rgba(243,238,230,.4)}
+h1,h2,h3{font-family:var(--d);line-height:.98;letter-spacing:-.03em}
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:7rem clamp(1.2rem,6vw,5rem) 4rem}
+.hero h1{font-size:clamp(3rem,10.5vw,9.5rem);font-weight:800;max-width:70vw}
+.hero h1,.hero p,.hero .acts{position:relative;z-index:2}
+.hero-pic{position:absolute;right:clamp(1rem,5vw,4.5rem);top:52%;translate:0 -50%;width:min(27vw,380px);aspect-ratio:3/4;border-radius:999px 999px 24px 24px;overflow:hidden;border:1px solid var(--acc);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 90px var(--glow);z-index:1}
+.hero-pic img{width:100%;height:100%;object-fit:cover;object-position:center top;transform:scale(1.15)}
+.hero-pic:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(11,13,16,.75))}
+.hl{display:block;overflow:hidden;padding-bottom:.06em}.hl span{display:block}
+.hl:nth-child(2){padding-left:clamp(.8rem,5vw,5rem);color:var(--jac)}
+.hl:nth-child(3){padding-left:clamp(1.6rem,10vw,10rem)}
+.hero p{max-width:32rem;margin:2rem 0 2rem;color:var(--mut);font-size:1.15rem}
+.hero .acts{display:flex;gap:1rem;flex-wrap:wrap}
+.cue{position:absolute;bottom:1.5rem;left:50%;width:2px;height:54px;background:linear-gradient(var(--gold),transparent);animation:cue 2s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+#story{height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem;padding:5rem clamp(1.2rem,6vw,5rem) 2rem;background:radial-gradient(ellipse at 75% 50%,#15181d,var(--ink) 70%)}
+.copy{position:relative;height:28rem;padding-left:clamp(1rem,3vw,2.5rem)}
+.panel{position:absolute;inset:0;opacity:0;transform:translateY(30px);transition:opacity .5s,transform .5s;pointer-events:none}
+.panel.on{opacity:1;transform:none;pointer-events:auto}
+.panel h2{font-size:clamp(2.4rem,5.5vw,5rem);margin-bottom:1rem}
+.panel p{color:var(--mut);max-width:30rem;margin-bottom:1rem}
+.panel .btn{margin-top:.4rem}
+.gl{font:700 .9rem var(--b);margin:.7rem 0 .4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chips span{font-size:.8rem;font-weight:600;padding:.28rem .7rem;border:1px solid var(--acc);border-radius:99px;color:var(--acc2)}
+.tag{display:inline-block;font-size:.85rem;font-weight:700;padding:.25rem .8rem;border-radius:99px;background:var(--tagbg);color:var(--gold);margin-bottom:1rem}
+.panel a.l{font-weight:700;color:var(--gold)}
+.track{position:absolute;left:clamp(.4rem,2vw,1.6rem);top:50%;translate:0 -50%;display:flex;flex-direction:column;gap:1.4rem}
+.track i{display:block;width:9px;height:9px;border-radius:50%;background:rgba(243,238,230,.25);transition:.3s}
+.track i.on{background:var(--gold);scale:1.7}
+.stage{perspective:1300px;display:grid;place-items:center;height:100%;position:relative}
+.stage:after{content:"";position:absolute;bottom:8%;width:min(60vw,360px);height:40px;border-radius:50%;background:radial-gradient(var(--glow2),transparent 70%);filter:blur(10px)}
+.prism{--w:min(44vw,270px);--h:calc(var(--w)*1.45);width:var(--w);height:var(--h);position:relative;transform-style:preserve-3d}
+.face{position:absolute;inset:0;transform:rotateY(calc(var(--i)*90deg)) translateZ(calc(var(--w)/2));backface-visibility:hidden;border-radius:14px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:1.6rem 1rem;border:1px solid rgba(255,255,255,.25);box-shadow:inset 0 0 60px rgba(255,255,255,.12)}
+.face svg{width:55%;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;margin-top:auto}
+.face b{font:800 clamp(1.5rem,3vw,2.2rem) var(--d);margin-top:auto;letter-spacing:-.02em}
+.f0{background:linear-gradient(160deg,var(--acc2),var(--acc) 55%,var(--accd));color:var(--ink)}
+.f1{background:linear-gradient(160deg,#242830,#0c0e11);color:var(--acc2);border-color:var(--acc)}
+.f2{background:linear-gradient(160deg,var(--acc),var(--accd));color:var(--ink)}
+.f3{background:linear-gradient(160deg,#1c2026,#07080a);color:var(--paper);border-color:var(--acc)}
+.band{padding:clamp(5rem,12vw,10rem) clamp(1.2rem,6vw,5rem);background:linear-gradient(135deg,var(--acc2),var(--acc) 50%,var(--accd));color:var(--ink)}
+.band h2{font-size:clamp(2.2rem,7vw,6rem);max-width:15ch;margin-bottom:1.5rem}
+.band p{max-width:36rem;font-size:1.15rem;margin-bottom:2rem;color:#16130a}
+.band .btn.p{background:var(--ink);color:var(--paper)}
+#projects{height:100vh;overflow:hidden;display:flex;align-items:center;background:var(--ink)}
+.rail{display:flex;gap:2rem;padding:0 clamp(1.2rem,6vw,5rem);align-items:stretch;will-change:transform}
+.intro{flex:0 0 min(80vw,26rem);display:flex;flex-direction:column;justify-content:center}
+.intro h2{font-size:clamp(2.6rem,6vw,5rem)}.intro p{color:var(--mut);margin-top:1rem}
+.card{flex:0 0 min(84vw,30rem);min-height:24rem;padding:2rem;border-radius:22px;display:flex;flex-direction:column;justify-content:flex-end;gap:.8rem;position:relative;overflow:hidden}
+.card:nth-of-type(1){background:linear-gradient(150deg,var(--acc2),var(--acc) 60%,var(--accd));color:var(--ink)}
+.card:nth-of-type(2){background:linear-gradient(150deg,#1c2026,#0e1013);border:1px solid var(--acc)}
+.card:nth-of-type(3){background:linear-gradient(150deg,#14171b,#08090b);border:1px solid rgba(255,255,255,.14)}
+.card:nth-of-type(4){background:var(--paper);color:var(--ink)}
+.card h3{font-size:clamp(1.8rem,3.4vw,2.6rem)}.card p{max-width:24rem;opacity:.85}
+.card .tag{align-self:flex-start;background:rgba(0,0,0,.18);color:inherit;margin:0}
+.about{display:grid;grid-template-columns:minmax(0,.8fr) 1.2fr;gap:clamp(1.5rem,5vw,5rem);align-items:center;padding:clamp(5rem,10vw,9rem) clamp(1.2rem,6vw,5rem)}
+.pic{aspect-ratio:4/5;border-radius:22px;border:1px solid var(--acc);overflow:hidden;background:linear-gradient(150deg,var(--acc),#15181d);display:grid;place-items:center;font:800 6rem var(--d)}
+.pic img{width:100%;height:100%;object-fit:cover;grid-area:1/1}
+.about h2{font-size:clamp(2.2rem,5vw,4.2rem);margin-bottom:1.2rem}
+.about p{color:var(--mut);max-width:34rem;margin-bottom:1rem}
+.about blockquote{margin-top:1.8rem;padding-left:1.2rem;border-left:3px solid var(--gold);font:600 1.3rem var(--d);letter-spacing:-.01em}
+.contact{text-align:center;padding:clamp(5rem,12vw,10rem) 1.2rem;background:linear-gradient(var(--dusk),var(--ink))}
+.contact h2{font-size:clamp(2.6rem,9vw,8rem);max-width:12ch;margin:0 auto 1.5rem}
+.contact p{color:var(--mut);margin:0 auto 2.5rem;max-width:30rem}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;max-width:62rem;margin:0 auto;text-align:left}
+.ways>div{padding:1.5rem;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:rgba(255,255,255,.03)}
+.ways h3{font-size:1.3rem;margin-bottom:.8rem}
+.ways a{display:block;color:var(--acc2);font-weight:600;padding:.2rem 0;overflow-wrap:anywhere}
+.num{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem;padding:.35rem 0;font-weight:600}
+.num a{display:inline-block;font-size:.85rem;border:1px solid var(--acc);border-radius:99px;padding:.15rem .8rem}
+#theme{position:fixed;right:1rem;bottom:1rem;z-index:70;background:rgba(11,13,16,.8);color:var(--paper);border:1px solid var(--acc);border-radius:99px;padding:.5rem 1rem;font:600 .85rem var(--b);cursor:pointer;backdrop-filter:blur(10px)}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.5rem clamp(1.2rem,6vw,5rem);background:var(--ink);color:var(--mut);font-size:.9rem}
+@media(max-width:800px){
+.hero-pic{display:none}
+nav a:not(.cta){display:none}
+#story{grid-template-columns:1fr;grid-template-rows:46% 1fr;padding-top:4.5rem}
+.stage{order:-1}.copy{height:100%}.track{display:none}
+.panel h2{font-size:2rem;margin-bottom:.6rem}.panel p{font-size:.95rem;line-height:1.5}.chips span{font-size:.72rem;padding:.2rem .55rem}.copy{padding-left:0}
+.about{grid-template-columns:1fr}
+#projects{height:auto;overflow:visible;padding:5rem 0}
+.rail{flex-direction:column;transform:none!important}.intro,.card{flex-basis:auto}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}.cue{animation:none}
+#story{height:auto;grid-template-columns:1fr}.copy{height:auto;display:grid;gap:3rem}
+.panel{position:static;opacity:1;transform:none}.track{display:none}
+#projects{height:auto;overflow:visible;padding:5rem 0}.rail{flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<div class="bar" aria-hidden="true"></div>
+<canvas id="bolt" aria-hidden="true"></canvas>
+
+<header>
+  <a class="logo" href="#home">OBI.</a>
+  <nav aria-label="Main">
+    <a href="#expertise">Expertise</a><a href="listings.html">Listings</a><a href="#projects">Projects</a><a href="#about">About</a>
+    <a class="cta" href="#contact">Let's talk</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-pic"><img src="assets/obi-portrait.jpg" alt="Portrait of Obi" onerror="this.parentNode.remove()"></div>
+  <h1 aria-label="Dream. Build. Invest.">
+    <span class="hl"><span>Dream.</span></span>
+    <span class="hl"><span>Build.</span></span>
+    <span class="hl"><span>Invest.</span></span>
+  </h1>
+  <p>I sell property in Centurion, build digital tools for it, automate the busywork and research the markets on the side.</p>
+  <div class="acts">
+    <a class="btn p" href="listings.html">View my properties</a>
+    <a class="btn g" href="#contact">Get in touch</a>
+  </div>
+  <span class="cue" aria-hidden="true"></span>
+</section>
+
+<section id="expertise" aria-label="Areas of expertise">
+  <div id="story">
+    <div class="copy">
+      <div class="track" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+      <article class="panel on">
+        <span class="tag">Active, taking enquiries</span>
+        <h2>Real estate</h2>
+        <p>Sales, rentals, prospecting and valuations, with a focus on Centurion and the surrounding areas.</p>
+        <a class="btn p" href="listings.html">Browse my listings</a> <a class="btn g" href="https://rawson.co.za/agents/oberon-meyer" target="_blank" rel="noopener">Rawson profile ↗</a>
+      </article>
+      <article class="panel">
+        <span class="tag">In build</span>
+        <h2>Web and CRM</h2>
+        <p>Websites, customer systems and small digital tools that make business workflows faster.</p>
+        <div class="gl">WordPress</div>
+        <div class="chips"><span>Custom websites</span><span>Themes and page builders</span><span>Plugins</span><span>Forms and lead capture</span><span>CRM integration</span><span>SEO basics</span><span>Speed and security</span></div>
+        <div class="gl">Hosting and CRMs</div>
+        <div class="chips"><span>VPS setup</span><span>Hosting</span><span>Domains and DNS</span><span>Website management</span><span>CRM platforms</span><span>Oracle</span></div>
+      </article>
+      <article class="panel">
+        <span class="tag">In build</span>
+        <h2>AI and automation</h2>
+        <p>AI-assisted workflows and automation that give time back.</p>
+        <div class="gl">n8n</div>
+        <div class="chips"><span>Workflow automation</span><span>Webhooks and APIs</span><span>Lead routing</span><span>Email and message follow-ups</span><span>Sheets and CRM sync</span></div>
+        <div class="gl">AI models</div>
+        <div class="chips"><span>Prompt design</span><span>AI assistants</span><span>Lead qualification</span><span>Content drafting</span><span>Document summaries</span><span>API integration</span></div>
+      </article>
+      <article class="panel">
+        <span class="tag">Demo research only</span>
+        <h2>Trading research</h2>
+        <p>Strategy backtests, risk rules and research notes. Experiments on demo accounts, with no live performance claims.</p>
+        <a class="btn p" href="trading.html">Open the trading journal</a>
+      </article>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="prism">
+        <div class="face f0" style="--i:0"><svg viewBox="0 0 64 64"><path d="M8 30 32 10l24 20M14 26v28h36V26M26 54V38h12v16"/></svg><b>Property</b></div>
+        <div class="face f1" style="--i:1"><svg viewBox="0 0 64 64"><path d="m22 20-14 12 14 12M42 20l14 12-14 12M36 14 28 50"/></svg><b>Digital</b></div>
+        <div class="face f2" style="--i:2"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="6"/><circle cx="12" cy="14" r="4"/><circle cx="52" cy="14" r="4"/><circle cx="12" cy="50" r="4"/><circle cx="52" cy="50" r="4"/><path d="M15 17l12 11M49 17 37 28M15 47l12-11M49 47 37 36"/></svg><b>Systems</b></div>
+        <div class="face f3" style="--i:3"><svg viewBox="0 0 64 64"><path d="M8 54h48M12 44l14-14 10 8 18-22M44 16h10v10"/></svg><b>Markets</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="property">
+  <h2>Centurion knows me. Let me know your plans.</h2>
+  <p>Buying, selling, renting or just curious what your home is worth? Local knowledge of Die Hoewes and the neighbourhoods around it, backed by Rawson Real Estate.</p>
+  <a class="btn p" href="listings.html">See my listings</a>
+</section>
+
+<section id="projects" aria-label="Projects">
+  <div class="rail">
+    <div class="intro"><h2>Work in motion.</h2><p>Scroll sideways through what I'm building. Each one gets a full write-up when it ships.</p></div>
+    <article class="card"><span class="tag">Ongoing</span><h3>Centurion market knowledge</h3><p>Die Hoewes and surrounding neighbourhoods: property stock, pricing and market activity.</p></article>
+    <article class="card"><span class="tag">In development</span><h3>Lead and workflow systems</h3><p>Organising prospecting, follow-ups and property lead information so nothing slips.</p></article>
+    <article class="card"><span class="tag">In progress</span><h3>Demo strategy backtesting</h3><p>A research log of rules, historical tests, risk parameters and lessons. Demo only.</p></article>
+    <article class="card"><span class="tag">You're on it</span><h3>This portfolio</h3><p>A living record of projects, progress and the people I'd like to build with.</p></article>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="pic"><span aria-hidden="true">O.</span><img src="assets/obi-portrait.jpg" alt="Portrait of Obi" onerror="this.remove()"></div>
+  <div>
+    <h2>Curious by nature. Driven to build.</h2>
+    <p>I'm Obi. My work spans real estate, technology, automation and financial markets. I like learning how things work and turning ideas into practical projects.</p>
+    <p>This portfolio grows as I complete projects and share results, with context and without hype.</p>
+    <blockquote>Build carefully. Measure honestly. Improve continuously.</blockquote>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Let's build something worth sharing.</h2>
+  <p>Property enquiries, project conversations or collaboration. Use whichever is easiest.</p>
+  <div class="ways">
+    <div><h3>Property enquiries</h3>
+      <a href="mailto:oberon.meyer@rawson.co.za?subject=Property%20enquiry">oberon.meyer@rawson.co.za</a>
+      <a href="https://rawson.co.za/agents/oberon-meyer" target="_blank" rel="noopener">My Rawson profile ↗</a></div>
+    <div><h3>Projects and collaboration</h3>
+      <a href="mailto:oberonmeyer@gmail.com?subject=Portfolio%20enquiry">oberonmeyer@gmail.com</a></div>
+    <div><h3>Call or WhatsApp</h3>
+      <div class="num">+27 65 063 7804 <a href="tel:+27650637804">Call</a><a href="https://wa.me/27650637804" target="_blank" rel="noopener">WhatsApp</a></div>
+      <div class="num">+27 76 471 0436 <a href="tel:+27764710436">Call</a><a href="https://wa.me/27764710436" target="_blank" rel="noopener">WhatsApp</a></div></div>
+  </div>
+</section>
+</main>
+
+<button id="theme" type="button" aria-label="Switch accent colour">Gold / Green</button>
+<footer><span>© 2026 OBI. <a href="listings.html">Listings</a> <a href="trading.html">Trading journal</a></span><a href="#home">Back to top ↑</a></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  var root=document.documentElement,tb=document.getElementById('theme');
+  try{if(localStorage.getItem('obi-theme')==='green')root.dataset.theme='green'}catch(e){}
+  tb.addEventListener('click',function(){var g=root.dataset.theme!=='green';root.dataset.theme=g?'green':'';try{localStorage.setItem('obi-theme',g?'green':'gold')}catch(e){}});
+  var glow=document.querySelector('.glow');
+  addEventListener('pointermove',function(e){glow.style.setProperty('--x',e.clientX+'px');glow.style.setProperty('--y',e.clientY+'px')});
+  var acc='#d4af37',acc2='#f1d98a';
+  function colours(){var cs=getComputedStyle(root);acc=cs.getPropertyValue('--acc').trim()||acc;acc2=cs.getPropertyValue('--acc2').trim()||acc2}
+  colours();tb.addEventListener('click',colours);
+  if(matchMedia('(pointer: fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var cv=document.getElementById('bolt'),g=cv.getContext('2d'),mx=0,my=0,tx=-1,ty=-1,seen=0;
+    function fit(){var d=Math.min(devicePixelRatio||1,2);cv.width=innerWidth*d;cv.height=innerHeight*d;g.setTransform(d,0,0,d,0,0)}
+    fit();addEventListener('resize',fit);
+    addEventListener('pointermove',function(e){mx=e.clientX;my=e.clientY;if(tx<0){tx=mx;ty=my}seen=performance.now()});
+    function zap(x1,y1,x2,y2,w,depth){
+      var dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy);if(L<6)return;
+      var n=Math.max(3,Math.floor(L/16)),nx=-dy/L,ny=dx/L,br=[],px=x1,py=y1;
+      g.lineWidth=w;g.beginPath();g.moveTo(x1,y1);
+      for(var i=1;i<n;i++){var t=i/n,o=(Math.random()-.5)*(depth?18:30)*Math.sin(t*Math.PI)+0;
+        px=x1+dx*t+nx*o;py=y1+dy*t+ny*o;g.lineTo(px,py);
+        if(!depth&&Math.random()<.2)br.push([px,py,px+(Math.random()-.5)*90,py+(Math.random()-.5)*90])}
+      g.lineTo(x2,y2);g.stroke();
+      br.forEach(function(b){zap(b[0],b[1],b[2],b[3],w*.55,1)});
+    }
+    (function loop(){
+      g.globalCompositeOperation='destination-out';g.fillStyle='rgba(0,0,0,.28)';g.fillRect(0,0,innerWidth,innerHeight);
+      g.globalCompositeOperation='lighter';
+      if(tx>=0){
+        tx+=(mx-tx)*.3;ty+=(my-ty)*.3;
+        if(performance.now()-seen<160){
+          g.shadowBlur=22;g.shadowColor=acc;g.strokeStyle=acc2;g.lineCap='round';g.lineJoin='round';
+          zap(tx,ty,mx,my,1.8,0);
+          g.fillStyle='#fff';g.beginPath();g.arc(mx,my,2.6,0,6.3);g.fill();
+          g.shadowBlur=0;
+        }
+      }
+      requestAnimationFrame(loop);
+    })();
+  }
+  if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  gsap.registerPlugin(ScrollTrigger);
+
+  if(document.querySelector('.hero-pic')){
+    gsap.from('.hero-pic',{opacity:0,scale:.92,duration:1.4,delay:.5,ease:'power3.out'});
+    gsap.to('.hero-pic img',{yPercent:10,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  }
+  gsap.from('.hl span',{yPercent:115,duration:1.2,ease:'power4.out',stagger:.14,delay:.2});
+  gsap.from('.hero p,.hero .acts',{opacity:0,y:20,duration:.9,delay:1,stagger:.15});
+
+  gsap.to('.bar',{scaleX:1,ease:'none',scrollTrigger:{scrub:.3,start:0,end:'max'}});
+
+  var panels=document.querySelectorAll('.panel'),dots=document.querySelectorAll('.track i'),cur=-1;
+  function show(n){if(n===cur)return;cur=n;panels.forEach(function(p,i){p.classList.toggle('on',i===n)});dots.forEach(function(d,i){d.classList.toggle('on',i===n)})}
+  gsap.set('.prism',{rotationX:-12});
+  gsap.to('.prism',{rotationY:-270,ease:'none',scrollTrigger:{
+    trigger:'#story',start:'top top',end:'+=320%',pin:true,scrub:.8,
+    snap:{snapTo:1/3,duration:{min:.2,max:.6},ease:'power2.inOut'},
+    onUpdate:function(s){show(Math.round(s.progress*3))}
+  }});
+  gsap.to('.prism',{y:-14,duration:2.4,ease:'sine.inOut',yoyo:true,repeat:-1});
+
+  ScrollTrigger.matchMedia({'(min-width: 801px)':function(){
+    var rail=document.querySelector('.rail');
+    gsap.to(rail,{x:function(){return -(rail.scrollWidth-innerWidth)},ease:'none',scrollTrigger:{
+      trigger:'#projects',start:'top top',end:function(){return '+='+(rail.scrollWidth-innerWidth)},
+      pin:true,scrub:.8,invalidateOnRefresh:true}});
+  }});
+})();
+</script>
+</body>
+</html>

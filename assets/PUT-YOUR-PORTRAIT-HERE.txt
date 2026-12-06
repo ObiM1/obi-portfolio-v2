@@ -1,0 +1,3 @@
+Copy your portrait from the old project into this folder and name it:
+obi-portrait.jpg
+(You can delete this note afterwards.)
