@@ -1,0 +1,56 @@
+{
+  "updated": "2026-12-12T00:00:00Z",
+  "listings": [
+    {
+      "id": "1370626",
+      "title": "10 Bedroom farm for sale in Die Hoewes, Centurion",
+      "status": "For sale",
+      "price": "R10,530,000",
+      "suburb": "Die Hoewes",
+      "city": "Centurion",
+      "type": "Farm",
+      "beds": 10,
+      "baths": 6,
+      "ref": "1370626",
+      "description": "A 10-bedroom farm in Die Hoewes, Centurion, offering space, versatility and room to grow. Full details and photos are on Rawson. This text will be replaced automatically on the first update.",
+      "features": [],
+      "images": [
+        "https://img.rawson.co.za/FL_Nrn9BjGLjpCEAJhUHnXVXdwIttpAQE_1xIIUtO6M/width:415/resizing_type:fit/height:234/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/d932752c-9407-4e4a-bb1b-ff8bf0ad2844.jpg"
+      ],
+      "rawson": "https://rawson.co.za/property/for-sale/pretoria-east-elite/1370626"
+    },
+    {
+      "id": "1369862",
+      "title": "5 Bedroom house for sale in Lyttelton Manor, Centurion",
+      "status": "For sale",
+      "price": "R3,750,000",
+      "suburb": "Lyttelton Manor",
+      "city": "Centurion",
+      "type": "House",
+      "beds": 5,
+      "baths": 2.5,
+      "garages": 3,
+      "floor": 528,
+      "erf": 2008,
+      "ref": "1369862",
+      "description": "A double-storey family home in Lyttelton Manor with five bedrooms, two studies, a lounge, TV room and dining room, plus a garden, pool and three garages. This text will be replaced automatically on the first update.",
+      "features": [
+        "5 Bedrooms",
+        "2.5 Bathrooms",
+        "2 Studies",
+        "1 TV Room",
+        "1 Lounge",
+        "1 Dining Room",
+        "3 Garages",
+        "Garden",
+        "Pool",
+        "Irrigation"
+      ],
+      "images": [
+        "https://img.rawson.co.za/NqJ4br5uM7i7uzlrswmRStFOO3ma_Pi7l93eGa_kV30/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/d6f6698f-2993-423d-9418-51fb1b48c8a5.jpg",
+        "https://img.rawson.co.za/tDAHyMvhS3TSeRJgvKl_S0x901X53dMXtGuBHD1M5Kc/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/fbf03b7b-9600-458f-8a63-d909fd8254db.jpeg"
+      ],
+      "rawson": "https://rawson.co.za/property/for-sale/pretoria-east-elite/1369862"
+    }
+  ]
+}
