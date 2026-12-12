@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:00:00Z",
+  "updated": "2026-12-12T22:03:28.430Z",
   "listings": [
     {
       "id": "1370626",
@@ -11,11 +11,24 @@
       "type": "Farm",
       "beds": 10,
       "baths": 6,
+      "floor": 1037,
+      "erf": 4239,
       "ref": "1370626",
-      "description": "A 10-bedroom farm in Die Hoewes, Centurion, offering space, versatility and room to grow. Full details and photos are on Rawson. This text will be replaced automatically on the first update.",
+      "description": "Discover an exceptional property offering space, versatility and an abundance of possibilities. Situated in a well-established area of Centurion, this impressive property sits on an expansive 4,239 m² erf with a substantial 1,037 m² building size. The home boasts 10 bedrooms and 6 bathrooms, complemented by multiple living areas, including a lounge, TV room, reception room and a dining room, providing ample space for comfortable living. A dedicated study offers additional flexibility for working from home. The kitchen features marble finishes, an extractor fan, stove and oven, while built-in cupboards throughout, a laundry and a bar area add to the home's practicality and entertainment appeal. The covered patio offers an additional space for entertaining guests and enjoying meals, making it an ideal setting for gatherings and relaxed outdoor dining. Outside, the property further boasts a garden, swimming pool and jacuzzi, creating an inviting environment for relaxation and entertaining. A granny flat provides additional flexibility for extended family, guests or potential supplementary accommodation. Additional features include solar panels, automated perimeter gate, burglar bars, security doors and secure open parking. Conveniently located close to a variety of schools, shopping centres and essential services, the property enjoys easy access to nearby educational institutions, including Hoërskool Centurion and Lyttelton Primary School. Shopping facilities such as Highlands Shopping Centre, Selbourne Centre and Lyttelton Shopping Centre are also within easy reach. Medical facilities, including Netcare Unitas Hospital, are conveniently nearby, while local emergency services further contribute to the area's accessibility. Whether you're looking for a spacious family home, accommodation for extended family or a property with versatile living potential, this property offers an abundance of space and possibilities.",
       "features": [],
       "images": [
-        "https://img.rawson.co.za/FL_Nrn9BjGLjpCEAJhUHnXVXdwIttpAQE_1xIIUtO6M/width:415/resizing_type:fit/height:234/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/d932752c-9407-4e4a-bb1b-ff8bf0ad2844.jpg"
+        "https://img.rawson.co.za/ybHMq4HGz4cpn7U4MU499-01_eTogqQk0qqj5Obi6XE/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/d932752c-9407-4e4a-bb1b-ff8bf0ad2844.jpg",
+        "https://img.rawson.co.za/65LX9MWLQoDuwtcYylNFed9oHxABN9QwxmRZsuT63k8/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/8e05b7ce-cb9a-474c-8c37-95391cc806b7.jpg",
+        "https://img.rawson.co.za/9_QXD-tyHM_fWLdZKnNGHX8Z2Xcy2JsNSOahKQwi9UY/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/ec3d62f1-8ecc-45e8-9648-c3ad1a08042b.jpg",
+        "https://img.rawson.co.za/gOAHhrBgn_VuyNc9bUC---UmhwCLwnv2XZ8q_jVR2-g/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/fb8ce419-95ad-4940-b354-b5cc3f1175f2.jpg",
+        "https://img.rawson.co.za/E11mfdkoCER9-czWEUt3PU5qnP1ElYiJMezhI1DtRnU/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/dac96ed1-dedb-45cb-a078-d75b9382dd77.jpg",
+        "https://img.rawson.co.za/6csksDDDX83mDY1m8Wo8jWTKy7T321qH2Rs9A3_fV1k/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/5cf9ba87-8c5f-47a2-8697-acf7b11fc09b.jpg",
+        "https://img.rawson.co.za/3fkMwlr5I3seYzDkG9afrEEwlh3K8bQJfZ9nN_w4XFY/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/3fa4bd59-dda7-4f4b-b6ab-acf50a115e92.jpg",
+        "https://img.rawson.co.za/gWFSjx7cQlPclx3zFR1dlyEmimVhLGC9aJiPPUkwvvg/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/cae4421c-b803-437e-8e4f-cdca1dda964b.jpg",
+        "https://img.rawson.co.za/3YN8ktKzrAvO2XG1P9HasIU6aPtoqZRQGUF419KZrdY/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/e665baf9-c0c7-4cdd-9310-24b55e5389ed.jpg",
+        "https://img.rawson.co.za/3Jh21UqdcIfz47w2UVCNuph4x4zFA-tUNLN9o_UjyWY/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/5b4d8145-b30c-499d-a2d9-de90e0e815ab.jpg",
+        "https://img.rawson.co.za/4Z0BfIS-Ausj3Kuf8-tdEEoYKIFyn5ZzMbfr8qSHE4k/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/016dfcfb-4115-4595-850b-e94b1e7a344e.jpg",
+        "https://img.rawson.co.za/jgo74muceTIYpwd1hBx66UoF8V1PkEOUxkikVwyGrtM/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/a0d196ff-96c3-4f74-b79c-ce1f8bbf33d4.jpg"
       ],
       "rawson": "https://rawson.co.za/property/for-sale/pretoria-east-elite/1370626"
     },
@@ -33,22 +46,21 @@
       "floor": 528,
       "erf": 2008,
       "ref": "1369862",
-      "description": "A double-storey family home in Lyttelton Manor with five bedrooms, two studies, a lounge, TV room and dining room, plus a garden, pool and three garages. This text will be replaced automatically on the first update.",
-      "features": [
-        "5 Bedrooms",
-        "2.5 Bathrooms",
-        "2 Studies",
-        "1 TV Room",
-        "1 Lounge",
-        "1 Dining Room",
-        "3 Garages",
-        "Garden",
-        "Pool",
-        "Irrigation"
-      ],
+      "description": "An impressive property in the heart of Lyttelton Manor, Centurion. Offering generous accommodation and versatile living spaces, this double-storey property is designed to accommodate the needs of a growing family while providing plenty of room to work, entertain and enjoy everyday living. The property features five bedrooms, 2.5 bathrooms and two dedicated studies, making it ideal for families who value additional space and the convenience of working from home. The living areas include a comfortable lounge, a separate TV room and a dedicated dining room, providing distinct spaces for relaxation, family gatherings and entertaining. Outside, the property offers a garden, swimming pool and irrigation system, creating an inviting environment for outdoor living and entertaining. A water storage tank provides additional practicality. Security features include burglar bars, security fencing, an automated perimeter gate and automated garage doors. Additional features include: Three garages. Walk-in closet. x2 geysers. Double-storey design. Swimming pool. garden. With its substantial stand, five bedrooms and multiple living and working spaces, this property offers an opportunity to secure a spacious family home in a well-established Centurion neighbourhood.",
+      "features": [],
       "images": [
         "https://img.rawson.co.za/NqJ4br5uM7i7uzlrswmRStFOO3ma_Pi7l93eGa_kV30/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/d6f6698f-2993-423d-9418-51fb1b48c8a5.jpg",
-        "https://img.rawson.co.za/tDAHyMvhS3TSeRJgvKl_S0x901X53dMXtGuBHD1M5Kc/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/fbf03b7b-9600-458f-8a63-d909fd8254db.jpeg"
+        "https://img.rawson.co.za/tDAHyMvhS3TSeRJgvKl_S0x901X53dMXtGuBHD1M5Kc/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/fbf03b7b-9600-458f-8a63-d909fd8254db.jpeg",
+        "https://img.rawson.co.za/KT1c9jBrC-YdswWDyJZ91FlbBgXkRCtiba13plpg9WA/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/b8e1846b-2f04-4c8f-8495-db0c1ed12c18.jpg",
+        "https://img.rawson.co.za/iHdprqRpJM9525GESOVsm9ERm-s_VTNI_4Hah-4vHik/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/bef2af2a-c3be-42f8-9e0b-7b3ff5a807c0.jpeg",
+        "https://img.rawson.co.za/4mzK51g8IyGfYcQ2c1ULJK1Ev9DAVxxTywIb-Z8BBNI/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/2f237a5a-364e-40eb-b57f-1aa3830f0ec0.jpeg",
+        "https://img.rawson.co.za/kfWOkfSQArfM-QYtBD_vzb8R_A38iRt7vOd-NuqVJ4M/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/e3a44acb-25fc-45c2-9cde-525cb760cbda.jpeg",
+        "https://img.rawson.co.za/kqPqUfSF3iuAD-gFH4yiKE34P7y9F5VCXNQ-3J9ZFF8/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/65ba711c-9148-4853-9604-94b16f53d783.jpeg",
+        "https://img.rawson.co.za/DHSUulDd6bSGSx3Y1DlmqTTWGrU2yHor9qGTy7lLTIA/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/bbb3d3a1-dd8d-4ffb-8ce7-dbfa8dc3c051.jpeg",
+        "https://img.rawson.co.za/jDhYvnA1Ri07vJX8fT72vS2Kn41AIPG_HY35xt7hp4I/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/fb5a558e-7a86-4c6e-bf13-3aca3d43d191.jpeg",
+        "https://img.rawson.co.za/V-4WmhNDq7UlhjqACjUGdoFSgt7ZEEyPPUgOctOMLqM/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/a2c864a6-db2f-408f-b0c8-3dc779f1d22e.jpeg",
+        "https://img.rawson.co.za/gXgBN_F9qUcB3nQcJ70ddIzyJuL0oGIdCWE4y-FGa-c/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/1f76c6d9-f429-492d-bc60-1a581855909e.jpeg",
+        "https://img.rawson.co.za/jGs9neJneQZPt_9_7kwIh6LPNZ4SFv4draDKLhz1SsY/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/6bb7976a-fd64-48d3-85f4-63ecd540f94d.jpeg"
       ],
       "rawson": "https://rawson.co.za/property/for-sale/pretoria-east-elite/1369862"
     }
