@@ -17,6 +17,7 @@
 <footer><span>© 2026 OBI.</span><a href="listings.html">Back to all listings</a></footer>
 <script src="listings.js"></script>
 <script>
+fetch('listings.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){window.LISTINGS=d.listings||[];
 (function(){
 var A=window.AGENT||{},L=window.LISTINGS||[],root=document.documentElement,app=document.getElementById('app');
 try{if(localStorage.getItem('obi-theme')==='green')root.dataset.theme='green'}catch(e){}
@@ -49,6 +50,7 @@ if(th)th.onclick=function(e){var b=e.target.closest('button');if(!b)return;var i
   document.querySelector('#main img').src=imgs[i];document.querySelector('#main img').alt=l.title+', photo '+(i+1);
   th.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-current',x===b)})};
 })();
+}).catch(function(){document.getElementById('app').innerHTML='<p class="empty">Could not load this listing right now. Please see my Rawson profile.</p>'});
 </script>
 </body>
 </html>
