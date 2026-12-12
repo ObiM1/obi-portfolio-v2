@@ -1,0 +1,30 @@
+name: Update listings
+on:
+  schedule:
+    - cron: '17 * * * *'   # every hour
+  workflow_dispatch:        # lets you run it by hand
+permissions:
+  contents: write
+concurrency:
+  group: update-listings
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save cheerio@1.0.0 playwright@1.49.1
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/update-listings.mjs
+      - name: Commit changes
+        run: |
+          if git diff --quiet listings.json; then echo "Nothing to commit"; exit 0; fi
+          git config user.name "listings-bot"
+          git config user.email "listings-bot@users.noreply.github.com"
+          git add listings.json
+          git commit -m "Update listings from Rawson"
+          git push
