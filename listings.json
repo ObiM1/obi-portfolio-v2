@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-12T22:03:28.430Z",
+  "updated": "2026-12-15T08:37:15.193Z",
   "listings": [
+    {
+      "id": "1371979",
+      "title": "3 Bedroom duplex townhouse - sectional for sale in Die Hoewes, Centurion",
+      "status": "For sale",
+      "price": "R1,250,000",
+      "suburb": "Die Hoewes",
+      "city": "Centurion",
+      "type": "Duplex townhouse - sectional",
+      "beds": 3,
+      "baths": 2,
+      "garages": 2,
+      "floor": 121,
+      "erf": 21446,
+      "ref": "1371979",
+      "description": "This three-bedroom apartment in the established residential suburb of Die Hoewes, Centurion, presents an opportunity worth exploring. Situated in the secure The Pines complex, this property offers three bedrooms and two bathrooms, including a private en-suite bathroom in the main bedroom. Its practical layout and three-bedroom configuration create potential appeal to families, working professionals and tenants seeking additional living space. Location is a key investment consideration. Die Hoewes offers convenient access to: Centurion Gautrain Station – commuter connectivity to Pretoria, Midrand and Johannesburg. Centurion Mall - established shopping, restaurants and entertainment. Jean Village Shopping Centre - everyday shopping convenience. Netcare Unitas Hospital - nearby healthcare facilities. Major transport routes connecting Centurion to surrounding business and commercial hubs. For investors, the combination of secure complex living, a three-bedroom configuration and access to established amenities makes this property an attractive buy-to-let prospect. Whether you are entering the property investment market or adding another asset to your portfolio, The Pines deserves your attention. Invest in location. Invest in potential. Invest in property. Contact us today to arrange a viewing.",
+      "features": [],
+      "images": [
+        "https://img.rawson.co.za/N-jlpSneWkCFL5bmmaHn-xwotsd20fJuv5ygRNa8nG8/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/1d538b5d-342d-4514-94fe-024462783463.jpg",
+        "https://img.rawson.co.za/ODzJT_fSOr8GphQlgmoJIuBIqK_Rt5IwjpPtlfpOOtc/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/d88e9c39-a854-4e5c-b445-b2b32a2a9c02.jpg",
+        "https://img.rawson.co.za/ImHlxTdzQo4MPdoipKhbjYuyqd6DqQrzXZMXS6hAWrc/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/711f1301-d299-470c-8918-d7bce86e93e6.jpg",
+        "https://img.rawson.co.za/qDLAWd83mThw9peVBR_Oob_4wrHMzTpntT_BjPmbz2o/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/f3fa82d5-4c93-4318-98d9-558a5ee3d986.jpg",
+        "https://img.rawson.co.za/z3IiFPmvHikFjjX34g4X2eBlNYzkOZKX5-gxdJjTAuI/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/593b4a57-6c21-44a8-9069-fd8e277df46f.jpg",
+        "https://img.rawson.co.za/2iyAqV0qSz_xV4pAx4_LpfAP3_eKyMcD0y9rGL1tfbM/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/deb55034-9bcb-4566-9402-8e5496415bcd.jpg",
+        "https://img.rawson.co.za/NtCVjkJvzWZ-KKCxs2KrpN9AURnwBo7ahP6xWmmVUns/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/d5f4bae1-3850-424d-8174-63bc0f0a41ae.jpg",
+        "https://img.rawson.co.za/l1k-p0jpY3140qCb8r5qBJsAjhN9ZD9kJ7Cybxn5SnU/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/794b045d-96c0-4780-bce2-bf8b53dbaea2.jpg",
+        "https://img.rawson.co.za/DS0d9WuaLxnptWg2FEiWl0e5U1DtcjNI-0xDhCk8TJE/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/59564b1d-5584-4fc2-9fd1-85cf3f77fe20.jpg",
+        "https://img.rawson.co.za/FqVJRI_v2p5sGMkhsuEbtn6QpTKQJT6OwGYcQHhN7Zo/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/263fb759-83d0-4beb-b6f4-6a1712360142.jpg",
+        "https://img.rawson.co.za/tP5bjy_-5x-GLctpz6N3HS8TA_2Svm1iVlhmB53fnFQ/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/e84df376-3988-4ff7-ba79-9124e0caf0f6.jpg",
+        "https://img.rawson.co.za/WCVdGBKmQYxB6FhD1J-kfvP0mBHsjKLWLe5R3KOC2go/width:1280/resizing_type:fit/plain/http://s3-eu-west-1.amazonaws.com/rawson-ire/764ffa07-3b6c-48aa-a893-be43f960bbc6.jpg"
+      ],
+      "rawson": "https://rawson.co.za/property/for-sale/pretoria-east-elite/1371979"
+    },
     {
       "id": "1370626",
       "title": "10 Bedroom farm for sale in Die Hoewes, Centurion",
